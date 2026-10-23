@@ -141,7 +141,7 @@
 
 | 工具 | 说明 | 链接 |
 |------|------|------|
-| Watt Toolkit（Steam++） | GitHub 加速访问 | https://steampp.net/ |
+| Watt Toolkit（Steam++） | GitHub  加速访问 | https://steampp.net/ |
 
 ---
 
